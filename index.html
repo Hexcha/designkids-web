@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DesignKids – Çizgiden Dünyaya!</title>
+  
+  <meta name="description" content="DesignKids: Çocuklar için eğlenceli grafik tasarım oyunları, araçları ve renk eğitimleri. Çizgini çiz, dünyayı boyala!" />
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;900&family=Baloo+2:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <nav aria-label="Ana menü">
+    <a href="#" class="logo-wrap" aria-label="DesignKids Ana Sayfa">
+      <div class="logo-img" aria-hidden="true">🎨</div>
+      <span class="logo-text">Design<span>Kids</span></span>
+    </a>
+    <ul class="nav-links">
+      <li class="active"><a href="#hero">🏠 Ev</a></li>
+      <li><a href="#about">👋 Hakkımızda</a></li>
+      <li><a href="#game">🎮 Renk Oyunu</a></li>
+      <li><a href="#colors">🌈 Renkler Dünyası</a></li>
+      <li><a href="#tools">🔍 Renk Dedektifi</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    
+    <section class="hero" id="hero" aria-labelledby="hero-heading">
+      <div class="hero-content">
+        <span class="hero-badge">🇹🇷 Türkiye'den Dünyaya!</span>
+        <h1 class="hero-title" id="hero-heading">
+          Çizgini çiz,<br>
+          <span class="highlight">dünyayı boyala!</span>
+        </h1>
+        <p class="hero-sub rich-text">
+          Hayal gücünün sınırlarını zorlamaya ne dersin? Grafik tasarımı sıkıcı derslerle değil, <span class="text-marker yellow">eğlenceli oyunlar</span>, interaktif araçlar ve yaratıcı görevlerle öğren! Renklerin gizli dilini çöz, temel şekillerden kendi sihirli evrenini yarat og içindeki sanatçıyı ortaya çıkar. Tasarım yolculuğun tam burada başlıyor!
+        </p>
+        <div class="hero-cta">
+          <a href="renkoyunu.html?mode=game" class="btn-primary">Hemen Oyuna Başla </a>
+          <a href="#about" class="btn-secondary">Nasıl Çalışır?</a>
+        </div>
+      </div>
+
+      <div class="hero-art" aria-hidden="true">
+        <div class="art-canvas">
+          <img src="images/happy_kid.jpg" alt="Tasarım yapan mutlu çocuk" />
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="about" aria-labelledby="activities-heading">
+      <div class="section-header-center">
+        <h2 class="section-title" id="activities-heading">🎒 Neler yapabilirsin?</h2>
+        <p class="section-sub rich-text">Sadece izlemekle kalma, yarat! Her yaştan çocuk için özel olarak hazırlanmış, hem eğlendiren hem de öğreten <span class="text-marker pink">tasarım oyunlarımıza</span> göz at.</p>
+      </div>
+      
+      <div class="cards-grid">
+        <div class="card c-yellow" tabindex="0">
+          <span class="card-icon">🎮</span>
+          <div class="card-title">Renk Oyunu</div>
+          <p class="card-desc">Ekranda beliren RGB kodlarını tahmin et, doğru eşleştirmelerle puanları topla. Marketten efsanevi ödülleri kap!</p>
+        </div>
+        
+        <div class="card c-blue" tabindex="0">
+          <span class="card-icon">🔍</span>
+          <div class="card-title">Renk Dedektifi</div>
+          <p class="card-desc">Kendi fotoğrafını yükle, piksellerin üzerine tıkla. Gizli renk kodlarını bularak dijital dünyanın şifrelerini çöz!</p>
+        </div>
+        
+        <div class="card c-teal" tabindex="0">
+          <span class="card-icon">🌈</span>
+          <div class="card-title">Renkler Dünyası</div>
+          <p class="card-desc">Temel renklerin gizli kodlarını (HEX ve RGB) dev renk sözlüğümüzden öğren ve usta bir renk uzmanı ol!</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="game" style="background:#fff;" aria-labelledby="game-heading">
+      <div class="split-container">
+        <div class="split-text">
+          <h2 class="section-title" id="game-heading">🎮 Renk Oyunu: <br><span class="text-marker orange">RGB Kâşifi!</span></h2>
+          <p class="split-intro rich-text">
+            Sihirli dünyanın renk muhafızı olmaya hazır mısın? 🌟 <br><br>
+            Ekranda beliren gizemli RGB kodlarının hangi büyüleyici renge ait olduğunu tahmin et, doğru eşleştirmeleri yaparak puanları havada yakala! Topladığın her sihirli puanla Tasarım Marketi'nin kapılarını arala ve birbirinden havalı, <strong style="color: var(--orange);">ödülleri</strong> keşfet! <br><br>
+            Hem renklerin gizli dilini çöz, hem de arkadaşlarına meydan okuyarak gerçek bir renk dehasına dönüş! Unutma, en iyi tasarımcılar renkleri sadece görmez, onları hisseder. Macera seni bekliyor!
+          </p>
+          <div style="margin-top: 36px;">
+            <a href="renkoyunu.html?mode=game" class="btn-primary">Hemen Oyuna Başla </a>
+          </div>
+        </div>
+        <div class="split-preview-wrap">
+          <div class="split-photo-placeholder" style="border-color: var(--orange); padding: 0; overflow: hidden; box-shadow: 6px 6px 0 rgba(255, 107, 53, 0.15);">
+            <img src="images/rgb_kasifi.jpeg" alt="Renk Oyunu RGB Kâşifi Ekran Görüntüsü" style="width: 100%; height: 100%; object-fit: cover; display: block;" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="colors" aria-labelledby="colors-heading">
+      <div class="section-header-center">
+        <h2 class="section-title" id="colors-heading">🌈 Renkler Dünyası</h2>
+        <p class="section-sub rich-text">Renkler sadece göz zevki değil, kelimeleri olmayan <span class="text-marker blue">büyülü bir dildir!</span> Hangi rengin ne anlama geldiğini og tasarımına nasıl bir duygu kattığını keşfetmeye ne dersin?</p>
+      </div>
+      
+      <div class="color-grid">
+        <div class="color-card" style="background:#FF6B35; color:var(--text);" tabindex="0">
+          <span>🔥</span>
+          <div class="color-name">Turuncu</div>
+          <div class="color-meaning">Enerji & Neşe</div>
+          <div class="color-codes">
+            <div>HEX: #FF6B35</div>
+            <div>RGB: 255, 107, 53</div>
+          </div>
+        </div>
+        <div class="color-card" style="background:#FFD93D; color:var(--text);" tabindex="0">
+          <span>☀️</span>
+          <div class="color-name">Sarı</div>
+          <div class="color-meaning">Mutluluk & Işık</div>
+          <div class="color-codes">
+            <div>HEX: #FFD93D</div>
+            <div>RGB: 255, 217, 61</div>
+          </div>
+        </div>
+        <div class="color-card" style="background:#FF4E91; color:var(--text);" tabindex="0">
+          <span>🌸</span>
+          <div class="color-name">Pembe</div>
+          <div class="color-meaning">Sevgi & Eğlence</div>
+          <div class="color-codes">
+            <div>HEX: #FF4E91</div>
+            <div>RGB: 255, 78, 145</div>
+          </div>
+        </div>
+        <div class="color-card" style="background:#7C3AED; color:#fff;" tabindex="0">
+          <span>🔮</span>
+          <div class="color-name">Mor</div>
+          <div class="color-meaning">Hayal & Gizem</div>
+          <div class="color-codes">
+            <div>HEX: #7C3AED</div>
+            <div>RGB: 124, 58, 237</div>
+          </div>
+        </div>
+        <div class="color-card" style="background:#3B82F6; color:var(--text);" tabindex="0">
+          <span>🌊</span>
+          <div class="color-name">Mavi</div>
+          <div class="color-meaning">Huzur & Güven</div>
+          <div class="color-codes">
+            <div>HEX: #3B82F6</div>
+            <div>RGB: 59, 130, 246</div>
+          </div>
+        </div>
+        <div class="color-card" style="background:#10B981; color:var(--text);" tabindex="0">
+          <span>🌿</span>
+          <div class="color-name">Yeşil</div>
+          <div class="color-meaning">Doğa & Büyüme</div>
+          <div class="color-codes">
+            <div>HEX: #10B981</div>
+            <div>RGB: 16, 185, 129</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="colors-cta">
+        <a href="renkoyunu.html?mode=info" class="btn-primary">Tüm Renk Sözlüğünü Aç! 🚀</a>
+      </div>
+    </section>
+
+    <section class="section" id="tools" style="background:#F0F4FF;" aria-labelledby="tools-heading">
+      <div class="split-container reverse">
+        <div class="split-text">
+          <h2 class="section-title" id="tools-heading">🔍 Renk Dedektifi: <br><span class="text-marker teal">Gizli Kodların Peşinde!</span></h2>
+          <p class="split-intro rich-text">
+            Bilgisayarların renkleri bizim gibi isimleriyle değil, gizli şifrelerle tanıdığını biliyor muydun? <br><br>
+            Renk Dedektifi'ne katılarak bu devasa dijital kütüphaneye gir! Hexadecimal (HEX) og RGB (Kırmızı-Yeşil-Mavi) kodlarının nasıl çalıştığını öğrenerek, kendi tasarımlarında usta bir teknoloji dedektifi gibi hisset. Renklerin dijital matematiğini çözdükçe, hayalindeki o mükemmel tonu bulmak çocuk oyuncağı olacak. <br><br>
+            Tasarımcı kimliğine yepyeni bir süper güç katmak og mükemmel paletler oluşturmak için büyütecini kap og şifreleri çözmeye başla!
+          </p>
+          <div style="margin-top: 36px;">
+            <a href="renkoyunu.html?mode=photo" class="btn-primary">Gizli Kodları Keşfet 🕵️</a>
+          </div>
+        </div>
+        <div class="split-preview-wrap">
+          <div class="split-photo-placeholder" style="border-color: var(--blue); padding: 0; overflow: hidden; box-shadow: 6px 6px 0 rgba(59, 130, 246, 0.15);">
+            <img src="images/fotograf_dedektifi.jpeg" alt="Renk Dedektifi Ekran Görüntüsü" style="width: 100%; height: 100%; object-fit: cover; display: block;" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="mission-band" id="about-mission" aria-labelledby="mission-heading">
+      <div>
+        <h2 id="mission-heading" style="text-shadow: 2px 2px 0px rgba(0,0,0,0.2);">Misyonumuz: Her çocuk bir tasarımcıdır! 💡</h2>
+        <p class="rich-text" style="color: #fff; opacity: 0.9;">Türkiye'deki her çocuğun grafik tasarımla erken yaşta tanışmasını, içindeki o sınırsız yaratıcılığı keşfetmesini og geleceğin büyük tasarımcıları, sanatçıları arasında parlayan bir yıldız olmasını hedefliyoruz.</p>
+      </div>
+      <div class="mission-stats" aria-label="İstatistikler">
+        <div class="stat-box"><span class="stat-num">500+</span><div class="stat-label">Eğlenceli Görev</div></div>
+        <div class="stat-box"><span class="stat-num">6-14</span><div class="stat-label">Yaş Aralığı</div></div>
+        <div class="stat-box"><span class="stat-num">🌍</span><div class="stat-label">Türkiye'den Dünyaya</div></div>
+        <div class="stat-box"><span class="stat-num">%100</span><div class="stat-label">Ücretsiz & Güvenli</div></div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <div>
+      <div class="logo-text">Design<span style="color: var(--yellow);">Kids</span> 🎨</div>
+      <p class="footer-sub">Çizginden Dünyaya — Türkiye'den Dünyaya!</p>
+    </div>
+    <p class="footer-copy">© 2026 DesignKids · Tüm hakları saklıdır ·  58 Sivas 58</p>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>

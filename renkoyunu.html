@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <title>Renk Atölyesi</title>
+    <meta name="description" content="Renk oyunları oyna ve fotoğraflardaki renkleri keşfet!">
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="renkoyunu.css">
+    <link href="https://fonts.googleapis.com/css?family=Nunito:400,700,800|Baloo+2:700,800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div id="homeScreen" class="screen">
+        <div class="home-container">
+            <h1 class="ana-baslik">Atölyeye<br><span style="color: var(--orange);">Hoş Geldin!</span></h1>
+            <p class="ana-aciklama">İstediğin aracı seç ve renklerin dünyasına dal!</p>
+            
+            <div class="menu-karti-container">
+                <div class="menu-karti c-orange" id="btnOyunModu">
+                    <div class="karti-ikon">🎮</div>
+                    <h2 class="card-title">Renk Oyunu</h2>
+                    <p class="card-desc">RGB kodlarını tahmin et, puanları topla ve marketten ödüller al!</p>
+                </div>
+
+                <div class="menu-karti c-pink" id="btnFotoModu">
+                    <div class="karti-ikon">📸</div>
+                    <h2 class="card-title">Foto Dedektifi</h2>
+                    <p class="card-desc">Fotoğraf yükle, piksellere tıkla ve gizli renk kodlarını bul!</p>
+                </div>
+
+                <div class="menu-karti c-purple" id="btnBilgiAvi">
+                    <div class="karti-ikon">📚</div>
+                    <h2 class="card-title">Bilgi Avı</h2>
+                    <p class="card-desc">Temel renklerin gizli kodlarını (HEX ve RGB) sözlükten öğren!</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="gameScreen" class="screen" style="display: none;">
+        <a href="index.html" class="geri-don-btn" style="text-decoration: none; display: flex; align-items: center; justify-content: center;">🏠 Ana Sayfaya Dön</a>
+        
+        <div id="puanCuzdani" class="puan-cuzdani" title="Ödül Marketini Aç!">
+            💰 Puan: <span id="toplamPuanGosterge">0</span>
+        </div>
+
+        <header id="baslikbar">
+            <div class="baslik">
+                <span>THE GREAT</span><br>
+                <span>COLOR GAME</span><br>
+                <div style="margin-top: 10px;">
+                    <span class="renkKodu" id="rgbHedef" style="display: block;">RGB(0, 0, 0)</span>
+                    <span class="renkKodu" id="hexHedef" style="display: block; font-size: 2.5vw; opacity: 0.85; margin-top: 5px;">#000000</span>
+                </div>
+            </div>
+        </header>
+
+        <nav id="navContainer">
+            <div id="nav">
+                <button class="btn-primary" id="yeniRenkBtn" type="button">YENİ RENK</button>
+                <span class="tekrardene"></span>
+                <div class="nav-buttons">
+                    <button id="easy" class="btn-secondary active" type="button">Kolay</button>
+                    <button id="hard" class="btn-secondary" type="button">Zor</button>
+                </div>
+            </div>
+        </nav>
+
+        <main>
+            <div id="kutu-container"></div>
+        </main>
+    </div>
+
+    <div id="photoScreen" class="screen" style="display: none;">
+        <a href="index.html" class="geri-don-btn" style="text-decoration: none; display: flex; align-items: center; justify-content: center;">🏠 Ana Sayfaya Dön</a>
+        
+        <div class="photo-app-container">
+            <div class="photo-header">
+                <h2 class="section-title">📸 Fotoğraf Dedektifi</h2>
+                <p class="section-sub">Görselin üzerindeki herhangi bir yere tıklayarak renk kodunu öğrenebilirsin.</p>
+                <input type="file" id="imageUpload" accept="image/*" class="file-input">
+                <label for="imageUpload" class="btn-primary">Kendi Fotoğrafını Yükle</label>
+            </div>
+
+            <div class="photo-workspace">
+                <div class="canvas-container">
+                    <canvas id="photoCanvas"></canvas>
+                </div>
+
+                <div class="color-info-panel">
+                    <h3 class="card-title" style="margin-bottom:15px;">Seçilen Renk</h3>
+                    <div id="colorPreviewBox" class="color-preview-box"></div>
+                    
+                    <div class="color-code-group">
+                        <label>HEX Kodu:</label>
+                        <div class="code-box"><span id="hexDisplay">#FFFFFF</span></div>
+                    </div>
+                    <div class="color-code-group">
+                        <label>RGB Kodu:</label>
+                        <div class="code-box"><span id="rgbDisplay">rgb(255, 255, 255)</span></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="infoScreen" class="screen" style="display: none;">
+        <a href="index.html" class="geri-don-btn" style="text-decoration: none; display: flex; align-items: center; justify-content: center;">🏠 Ana Sayfaya Dön</a>
+        <div class="section" style="max-width: 1000px; margin: 0 auto; text-align: center;">
+            <h2 class="section-title">📚 Renk Bilgi Avı</h2>
+            <p class="section-sub">Tasarım dünyasının en temel renklerini ve gizli kodlarını keşfet!</p>
+            <div class="table-container" id="infoGrid"></div>
+        </div>
+    </div>
+
+    <div id="pixelCatScreen" class="screen" style="display: none;">
+        <a href="index.html" class="geri-don-btn" style="text-decoration: none; display: flex; align-items: center; justify-content: center;">🏠 Ana Sayfaya Dön</a>
+        <div class="section" style="max-width: 800px; margin: 0 auto; text-align: center;">
+            <h2 class="section-title">🎨 Pixel Kedi Boyama</h2>
+            <p class="section-sub">Doğru rengi seç ve sayılara tıklayarak kediyi tamamla!</p>
+            
+            <div class="pixel-palette" id="pixelPalette">
+                <button class="palette-btn" data-color="1" style="background-color: #1A1A2E; color: white;">1</button>
+                <button class="palette-btn" data-color="2" style="background-color: #FFFFFF;">2</button>
+                <button class="palette-btn" data-color="3" style="background-color: #FF4E91; color: white;">3</button>
+            </div>
+
+            <div class="pixel-grid" id="pixelGrid"></div>
+        </div>
+    </div>
+
+    <div id="marketModal" class="market-modal">
+        <div class="market-icerik">
+            <h2 class="section-title">Ödül Marketi 🎁</h2>
+            <p class="section-sub">Mevcut Puanın: <strong id="marketPuan">0</strong></p>
+            <div class="odul-liste">
+                <button class="btn-secondary odul-btn" data-fiyat="10" data-odul="konfeti">🎉 Konfeti (10 Puan)</button>
+                <button class="btn-secondary odul-btn" data-fiyat="20" data-odul="kedi">🐱 Kedi Sev (20 Puan)</button>
+                <button class="btn-secondary odul-btn" data-fiyat="50" data-odul="araba">🏎️ Araba (50 Puan)</button>
+                <button class="btn-secondary odul-btn" data-fiyat="100" data-odul="roket">🚀 Roket (100 Puan)</button>
+                <button class="btn-primary odul-btn" data-fiyat="500" data-odul="pixelkedi" id="btnPixelKediAl">🎨 Pixel Kedi Kilidini Aç (500 Puan)</button>
+            </div>
+            <button id="marketKapat" class="btn-secondary" style="margin-top: 20px;">Kapat</button>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+    <script src="renkoyunu.js"></script>
+</body>
+</html>
