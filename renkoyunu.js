@@ -149,11 +149,20 @@ document.addEventListener("DOMContentLoaded", function() {
     var kutuContainer = document.querySelector("#kutu-container");
     
     var toplamPuan = 0; 
+    var toplamPuan = parseInt(localStorage.getItem("kayitliPuan")) || 0; 
     var denemeSayisi = 0; var aktifMod = "easy";
     var puanTablosuHard = [100, 80, 50, 30, 20, 10]; 
     var puanTablosuEasy = [50, 30, 10];              
 
-    function puanGuncelle() { document.getElementById("toplamPuanGosterge").textContent = toplamPuan; }
+    function puanGuncelle() { 
+       
+        document.getElementById("toplamPuanGosterge").textContent = toplamPuan; 
+        
+        localStorage.setItem("kayitliPuan", toplamPuan);
+    }
+
+    
+    puanGuncelle();
     function baslatOyun() { if (!window.location.hash) window.location.hash = "easy"; checkHash(); }
 
     document.querySelector("#easy")?.addEventListener("click", function() { aktifMod = "easy"; window.location.hash = "easy"; checkHash(); });
